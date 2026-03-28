@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main dark background -->
+    <color name="bg_main">#0D0D0D</color>
+
+    <!-- Top bar / input bar background -->
+    <color name="bg_topbar">#1A1A2E</color>
+
+    <!-- Cyan accent – used for borders and app title -->
+    <color name="accent_cyan">#00D4FF</color>
+
+    <!-- Blue for user chat bubbles and send button -->
+    <color name="user_bubble">#0078FF</color>
+
+    <!-- Dark blue for bot chat bubbles -->
+    <color name="bot_bubble">#1E1E3F</color>
+
+    <!-- Voice button red -->
+    <color name="voice_red">#FF4444</color>
+
+    <!-- Text colors -->
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_grey">#AAAAAA</color>
+    <color name="text_hint">#666666</color>
+
+    <!-- Primary / status bar -->
+    <color name="colorPrimary">#1A1A2E</color>
+    <color name="colorPrimaryDark">#0D0D0D</color>
+    <color name="colorAccent">#00D4FF</color>
+</resources>

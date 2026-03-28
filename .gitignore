@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Personal data
+suhrt_profile.json
+
+# Android build
+android/SuhrtAI/.gradle/
+android/SuhrtAI/build/
+android/SuhrtAI/app/build/
+android/SuhrtAI/local.properties
+*.iml
+.idea/
+
+# VS Code
+.vscode/

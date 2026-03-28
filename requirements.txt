@@ -1,0 +1,11 @@
+google-genai>=1.68.0
+pyttsx3
+SpeechRecognition
+pyaudio
+opencv-python
+schedule
+psutil
+plyer
+pillow
+pymongo
+requests

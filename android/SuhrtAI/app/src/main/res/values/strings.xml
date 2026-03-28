@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Suhrt AI</string>
+    <string name="hint_message">Type a message…</string>
+    <string name="cd_voice">Voice input</string>
+    <string name="cd_send">Send message</string>
+    <string name="welcome">Hello! I am Suhrt AI. How can I help you today?</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_thinking">Suhrt AI is thinking…</string>
+    <string name="status_listening">Listening…</string>
+    <string name="permission_mic">Microphone permission is required for voice input.</string>
+</resources>
